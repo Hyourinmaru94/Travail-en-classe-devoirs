@@ -1,0 +1,17 @@
+def fusion(l1, l2):
+    i, j = 0, 0
+    resultat = []
+    while i < len(l1) and j < len(l2):
+        if l1[i] <= l2[j]:
+            resultat.append(l1[i])
+            i += 1
+        else:
+            resultat.append(l2[j])
+            j += 1
+    while i < len(l1):
+        resultat.append(l1[i])
+        i += 1
+    while j < len(l2):
+        resultat.append(l2[j])
+        j += 1
+    return resultat
